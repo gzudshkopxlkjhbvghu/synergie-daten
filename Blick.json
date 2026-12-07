@@ -2,7 +2,7 @@
  "type": "synergie-blick",
  "oeffentlich": true,
  "stand": "A157",
- "savedAt": "2026-11-11T17:34:32.172Z",
+ "savedAt": "2026-12-07T12:41:48.764000Z",
  "people": [
   {
    "id": "philipp",
@@ -206,7 +206,10 @@
    "wohnort": "Grefrath",
    "ortKern": "Grefrath",
    "hobbys": "Gute Gespräche, Konversation, Diskutieren, Drehleier, Trampolin, packende Filme, aufklärende Dokumentationen, Klavier, Gitarre, Flöte (nicht Querflöte)",
+   "ausbildung": "Bürokauffrau",
+   "beruf": "Taxi Höpfner, Lego, selbstständig",
    "bieten": "Empathie, Mitgefühl, Freundschaft, Liebe, Gespräche, Musik",
+   "gebrauchen": "Unterhaltung",
    "hobbyKern": "Musik / DJ",
    "angebotTyp": "Empathie / Begleitung",
    "tagsHobby": [
@@ -951,6 +954,14 @@
    "text": "Jajajajajajjajajajajajajajak",
    "login": "Alter Sack",
    "zeit": "29.10.2026, 23:05",
+   "antworten": []
+  },
+  {
+   "id": "th-mxd9ej49",
+   "titel": "Frei Schnauze",
+   "text": "Wie kann alles hinterlegt werden. Mal sehen, was sich entwickelt.",
+   "login": "Alter-Stein.",
+   "zeit": "07.12.2026, 13:41",
    "antworten": []
   }
  ],
